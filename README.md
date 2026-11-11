@@ -1,3 +1,5 @@
+> **Merged into [agent-faultbench](https://github.com/simin-yuan/agent-faultbench).** The suite is preserved there under `suites/double-exec`; this repository is archived and read-only.
+
 # agent-double-exec-bench
 
 Simin Yuan · [github.com/simin-yuan](https://github.com/simin-yuan)
