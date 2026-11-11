@@ -100,3 +100,6 @@ DOI [10.5281/zenodo.23808696](https://doi.org/10.5281/zenodo.23808696) — conce
 
 License: MIT, except `upstream/smolagents-fix.patch`, which is a diff against Hugging Face `smolagents`
 (Apache-2.0); the code it patches stays under that license.
+---
+
+Part of the agent reliability toolkit → [agent-faultbench](https://github.com/simin-yuan/agent-faultbench)
